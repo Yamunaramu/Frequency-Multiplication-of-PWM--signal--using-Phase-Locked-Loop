@@ -82,3 +82,13 @@ Refer to the `Hardware_Implementation` folder for implementation photographs.
 - `PLL_Circuit/` – PLL circuit diagram and related information.
 - `Hardware_Implementation/` – Hardware and PCB implementation photographs.
 - `Experimental_Results/` – Input and PLL output waveform observations.
+
+## 9. References
+
+1. Datasheet of CD4046 – Phase Locked Loop IC, Texas Instruments.
+2. Datasheet of IC 7490 – Decade Counter, Texas Instruments.
+3. Boylestad, R.L., and Nashelsky, L. – Electronic Devices and Circuit Theory, Pearson Education.
+4. Arduino Official Documentation – https://www.arduino.cc/
+5. “Frequency Multiplier using PLL IC 4046” – Electronic Circuits Tutorials, https://www.electroniccircuits.com
+
+
