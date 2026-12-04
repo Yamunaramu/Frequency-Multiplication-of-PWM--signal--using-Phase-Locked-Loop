@@ -76,7 +76,7 @@ Refer to the `Hardware_Implementation` folder for implementation photographs.
 
 - **Application:** Frequency Multiplication
 
-## 9. Repository Contents
+## 8. Repository Contents
 
 - `Arduino_Code/` – Arduino program for PWM signal generation.
 - `PLL_Circuit/` – PLL circuit diagram and related information.
